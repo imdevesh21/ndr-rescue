@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: ndr-rescue
+    runtime: node
+    region: singapore
+    plan: starter # a sleeping free instance would miss polls and reminders, and answer the tests slowly
+    buildCommand: npm ci --include=dev && npm --prefix web ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - { key: NODE_VERSION, value: 22.24.0 }
+      - { key: NODE_ENV, value: production }
+      - { key: EVAL_HOOKS, value: "true" }
+      - { key: APP_SECRET, generateValue: true }
+      - { key: WEBHOOK_SECRET, generateValue: true }
+      - { key: DATABASE_URL, sync: false }
+      - { key: TMS_API_KEY, sync: false }
+      - { key: GEMINI_API_KEY, sync: false }
+      - { key: OPS_PASSWORD, sync: false }
+      - { key: PUBLIC_URL, sync: false }

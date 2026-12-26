@@ -1,0 +1,37 @@
+{
+  "name": "ndr-rescue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saves failed COD deliveries over a WhatsApp-style chat, and writes the result to the TMS exactly once.",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && npm --prefix web run build",
+    "build:server": "tsc -p tsconfig.json",
+    "start": "node --env-file-if-exists=.env dist/src/main.js",
+    "dev": "npm run build && npm start",
+    "test": "npm run build:server && node --test \"dist/test/*.test.js\"",
+    "eval": "npm run build:server && node --env-file-if-exists=.env dist/tools/eval.js",
+    "mock-tms": "npm run build:server && node dist/tools/mock-tms.js",
+    "smoke": "npm run build:server && node --env-file-if-exists=.env dist/tools/smoke.js",
+    "vercel:env": "npm run build:server && node --env-file-if-exists=.env dist/tools/vercel-env.js",
+    "tms:check": "npm run build:server && node --env-file-if-exists=.env dist/tools/tms-check.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@nestjs/common": "^11.2.15",
+    "@nestjs/core": "^11.2.15",
+    "@nestjs/platform-express": "^11.2.15",
+    "@vercel/functions": "^4.0.8",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "typescript": "5.9"
+  }
+}

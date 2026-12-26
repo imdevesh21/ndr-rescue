@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Contest samples, on a Monday",
+    "total": 300,
+    "passed": 300,
+    "skipped": 0,
+    "failures": [],
+    "byLanguage": {
+      "hi": "69/69",
+      "en": "94/94",
+      "hinglish": "88/88",
+      "ta": "49/49"
+    },
+    "byAction": {
+      "no_reply": "21/21",
+      "close_politely": "20/20",
+      "reattempt": "97/97",
+      "rto": "26/26",
+      "redirect": "18/18",
+      "opt_out": "15/15",
+      "address_update": "55/55",
+      "prepaid": "31/31",
+      "no_promise": "17/17"
+    },
+    "doubleBookings": 0,
+    "costInr": 0,
+    "rescued": 183,
+    "stats": {
+      "requests": 642,
+      "writes": 224,
+      "deduped": 40,
+      "failed500": 69,
+      "lost": 40,
+      "limited": 0
+    }
+  },
+  {
+    "name": "Contest samples, on a Saturday (tomorrow is Sunday)",
+    "total": 300,
+    "passed": 300,
+    "skipped": 0,
+    "failures": [],
+    "byLanguage": {
+      "hi": "69/69",
+      "en": "94/94",
+      "hinglish": "88/88",
+      "ta": "49/49"
+    },
+    "byAction": {
+      "no_reply": "21/21",
+      "close_politely": "20/20",
+      "reattempt": "97/97",
+      "rto": "26/26",
+      "redirect": "18/18",
+      "opt_out": "15/15",
+      "address_update": "55/55",
+      "prepaid": "31/31",
+      "no_promise": "17/17"
+    },
+    "doubleBookings": 0,
+    "costInr": 0,
+    "rescued": 183,
+    "stats": {
+      "requests": 647,
+      "writes": 224,
+      "deduped": 45,
+      "failed500": 69,
+      "lost": 45,
+      "limited": 0
+    }
+  },
+  {
+    "name": "Harder set, on a Monday",
+    "total": 117,
+    "passed": 117,
+    "skipped": 0,
+    "failures": [],
+    "byLanguage": {
+      "en": "67/67",
+      "hinglish": "28/28",
+      "ta": "10/10",
+      "hi": "12/12"
+    },
+    "byAction": {
+      "reattempt": "57/57",
+      "any_reattempt": "2/2",
+      "prepaid": "7/7",
+      "pending_confirmation": "2/2",
+      "rto": "13/13",
+      "no_promise": "5/5",
+      "address_update": "16/16",
+      "opt_out": "9/9",
+      "close_politely": "2/2",
+      "needs_human": "2/2",
+      "address_and_reattempt": "1/1",
+      "redirect": "1/1"
+    },
+    "doubleBookings": 0,
+    "costInr": 0.11118600000000001,
+    "rescued": 82,
+    "stats": {
+      "requests": 286,
+      "writes": 106,
+      "deduped": 20,
+      "failed500": 28,
+      "lost": 20,
+      "limited": 0
+    }
+  }
+]
